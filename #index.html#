@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@100;200;300;400&display=swap" />
+    <link rel='icon' href='favicon.png' type='image/x-icon'/>
+    <meta charset="utf-8"/>
+    <meta name="author" content="Talie Massachi">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talie Town</title>
+  </head>
+  <body>
+    <script>0</script>
+    <!-- Design and template by Talie Massachi | https://talie.town/ -->
+    <div class="main-column">
+      <div class="content">
+        <header class="page-heading">
+          <h1 class="title">
+            Talie Massachi
+          </h1>
+
+          <nav class="menu">
+            <ul>
+              <li><a href="#about-me">About Me</a></li>
+
+              <li><a href="#projects">Projects</a></li>
+
+              <li><a href="#teaching">Teaching</a></li>
+
+              <li><a href="#publications">Publications</a></li>
+
+            </ul>
+          </nav>
+        </header>
+
+        <!-- <div class="announcement">
+            <p>I'm currently on the job market for academic positions with a strong focus on teaching, starting Summer or Fall 2025. Please feel free to reach out :)</p>
+        </div> -->
+
+        <div class="intro">
+          <div class="headshot">
+            <img src="images/headshot.jpg" alt="headshot of Talie">
+          </div>
+
+          <div class="self-descrip">
+            <h2 class="subheading" id="about-me">
+              About me
+            </h2>
+            <p class="inner-text">
+              I am a lecturer of computer science at the University of Pennsylvania.
+              I am interested in human-computer interaction and education.
+              I completed my PhD in computer science at Brown University, 
+              where I worked in the <a href="https://hci.brown.edu/">Brown HCI Lab</a>, 
+              advised by <a href="https://jeffhuang.com/">Prof. Jeff Huang</a>.
+              My research focuses on how we build and maintain social support networks over social media and other online communication.
+              Previously, I worked as a software engineer at <a href="https://constructor.io/">constructor.io</a>.
+              I graduated from Brandeis University in 2018, where I majored in computer science and psychology. OOPS.
+            </p>
+
+
+            <div class="personal-links">
+              <ul>
+                <li><a href="pdfs/CV.pdf">CV</a></li>
+                <li><a href="https://scholar.google.com/citations?hl=en&user=xtcK73oAAAAJ">Google Scholar</a></li>
+                <li><a href="https://twitter.com/talietown">Twitter</a></li>
+                <li><a rel="me" href="https://hci.social/@Talie">Mastodon</a></li>
+                <li><a href="https://github.com/Shmaltalk">Github</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="proj-list" id="projects">
+          <h2 class="subheading">
+            Research Projects
+          </h2>
+
+          <div class="proj">
+            <div class="split-col-img">
+              <a href="https://chime.cs.brown.edu/"><img src="images/chirp_bird.png" alt="the chirp logo. a yellow bird that is shaped like a chat bubble."></a>
+            </div>
+
+            <div class="split-col-content">
+              <div class="bold-title">
+                Chirp
+              </div>
+              <div class="decrip">
+                a social support system and sandbox space. Provides anonymous, emoji-only,
+                social mood tracking for safe evaluation of socio-emotional impacts of
+                online communication spaces. Evaluated in 90-person user study
+                (CSCW 2024).
+                <a href="https://chirp.cs.brown.edu/">Website</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj">
+            <div class="split-col-img">
+              <a href="https://sochiatrist.cs.brown.edu/"><img src="images/new-sochiatrist-logo.png" alt="the sochiatrist logo. a neutral emoji, wink emoji, and tired emoji in a chat bubble."></a>
+            </div>
+
+            <div class="split-col-content">
+              <div class="bold-title">
+                Sochiatrist
+              </div>
+
+              <div class="decrip">
+                a social data extractor used to predict signals of mental health from social messaging data while preserving anonimity.
+                Active since 2019, has extracted data from over 350 individuals from patient
+                populations with clinical collaborators.
+                <a href="https://sochiatrist.cs.brown.edu/">Website</a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="courses-list" id="teaching">
+          <h2 class="subheading">
+            Teaching
+          </h2>
+
+          <div class="course">
+            <div class="split-col-img">
+              <a href="courses/cit5940"><img src="images/cit5940-bird.png" alt="a drawing of a pelican sitting on its butt. Illustration by Carlos Vega."></a>
+            </div>
+            <div class="split-col-content">
+              <div class="bold-title">
+                CSCI 5940: Data Structures & Software Design
+              </div>
+
+              <div class="decrip">
+                University of Pennsylvania, Spring 2026, 80 students.
+              </div>
+
+              <div class="course-links">
+                <a href="courses/cit5940/">Website</a>
+                <a href="https://docs.google.com/document/d/1VPGJIFbPpyyl2GVennc6-2rXLA8v234yhAzoxrGJ5K4/edit?tab=t.0">Syllabus</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="course">
+            <div class="split-col-img">
+              <a href="courses/spring2024_cs1300"><img src="images/singing-owl.png" alt="a drawing of a owl singing to itself. Illustration by Caitlin Rowlings."></a>
+            </div>
+            <div class="split-col-content">
+              <div class="bold-title">
+                CSCI 1300: User Interface and User Experience
+              </div>
+
+              <div class="decrip">
+                Brown University, Spring 2024, 100 students. <br>
+                Co-taught with <a href="https://www.linkedin.com/in/veecho/">Vanessa Cho</a>.
+              </div>
+
+              <div class="course-links">
+                <a href="courses/spring2024_cs1300/">Website</a>
+                <a href="pdfs/CSCI1300_Spring_24_Syllabus.pdf">Syllabus</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="course">
+            <div class="split-col-img">
+              <a href="courses/spring2023_cs0130"><img src="courses/spring2023_cs0130/images/Bird_3.png" alt="a cartoon bird looking at its phone. Illustration by Caitlin Rowlings."></a>
+            </div>
+            <div class="split-col-content">
+              <div class="bold-title">
+                CSCI 0130: User Interface and User Experience Workshop
+              </div>
+
+              <div class="decrip">
+                Brown University, Spring 2023, 21 students. <br>
+                Intro to UI/UX for non-majors.
+              </div>
+
+              <div class="course-links">
+                <a href="courses/spring2023_cs0130">Website</a>
+                <a href="pdfs/CSCI0130_Spring_23_Syllabus.pdf">Syllabus</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pubs-list" id="publications">
+          <h2 class="subheading">
+            Publications
+          </h2>
+          <div class="note">
+            <em>* Denotes equal contribution</em>
+          </div>
+
+          <div class="pub">
+            <div class="bold-title">
+              Chirp: The Impact of Private Online Self-Disclosure on Perceived Social Support
+            </div>
+            <div class="descrip">
+              <em>Talie Massachi</em>, John Roy, Lauren Choi, Gabriela Hoefer, Shaun Wallace, Jeff Huang
+              (CSCW 2024)
+              <a href="pdfs/Chirp_CSCW2024.pdf">PDF</a>
+            </div>
+          </div>
+
+          <div class="pub">
+            <div class="bold-title">
+              Towards Inclusive Futures for Worker Wellbeing
+            </div>
+            <div class="descrip">
+              Sachin Pendse, <em>Talie Massachi</em>, Jaleh Mahdavimoghaddam, Jenna Butler, Jina Suh, Mary Czerwinski (CSCW 2024)
+              <!-- <a href="pdfs/Pearl_IUI2023.pdf">PDF</a> -->
+            </div>
+          </div>
+
+          <div class="pub">
+            <div class="bold-title">
+              Pearl: A Technology Probe for Machine-Assisted Reflection on Personal Data
+            </div>
+            <div class="descrip">
+              Matthew Jörke, Yasaman S Sefidgar, <em>Talie Massachi</em>, Jina Suh, Gonzalo Ramos
+              (IUI 2023)
+              <a href="pdfs/Pearl_IUI2023.pdf">PDF</a>
+            </div>
+          </div>
+
+          <div class="pub">
+            <div class="bold-title">
+              Understanding the Needs of Enterprise Users in Collaborative Python Notebooks
+            </div>
+            <div class="descrip">
+              Catherine Li, <em>Talie Massachi</em>, Jordan Eschler, Jeff Huang
+              (CHI Case Studies 2023)
+              <a href="pdfs/Notebooks_CHI2023.pdf">PDF</a>
+            </div>
+          </div>
+
+          <div class="pub">
+            <div class="bold-title">
+              Bridging the Social Distance: Offline to Online Social Support during the COVID-19 Pandemic
+            </div>
+            <div class="decrip">
+              Gabriela Hoefer*, <em>Talie Massachi*</em>, Neil G Xu, Nicole Nugent, Jeff Huang
+              (CSCW 2022)
+              <a href="pdfs/Bridging_CSCW2022.pdf">PDF</a>
+            </div>
+          </div>
+
+          <div class="pub">
+            <div class="bold-title">
+              Leveraging Mobile-Based Sensors for Clinical Research to Obtain Activity and Health Measures for Disease Monitoring, Prevention, and Treatment
+            </div>
+            <div class="descrip">
+              Hari Dandapani, Natalie Davoodi, Lucie Joerg, Melinda Li, Daniel Strauss, Kelly Fan, <em>Talie Massachi</em>, Elizabeth Goldberg
+              (Frontiers in Digital Health 2022)
+              <a href="pdfs/leveraging_sensors.pdf">PDF</a>
+            </div>
+          </div>
+
+          <div class="pub">
+            <div class="bold-title">
+              Sochiatrist: Signals of Affect in Messaging Data
+            </div>
+            <div class="descrip">
+              <em>Talie Massachi*</em>, Grant Fong*, Varun Mathur*, Sachin R. Pendse*, Gabriela Hoefer, Jessica Fu, Chong Wang, Nikita Ramoji, Nicole Nugent, Megan Ranney, Daniel Dickstein, Michael Armey, Ellie Pavlick, Jeff Huang
+              (CSCW 2020)
+              <a href="pdfs/Sochiatrist_CSCW2020.pdf">PDF</a> <a href="https://youtu.be/9sWdQtLzOOA">Video</a>
+            </div>
+          </div>
+
+          <div class="pub">
+            <div class="bold-title">
+              Racing Heart and Sweaty Palms
+            </div>
+            <div class="descrip">
+              Mathieu Chollet, <em>Talie Massachi</em>, Stefan Scherer
+              (IVA 2017)
+              <a href="pdfs/virtual_audiences.pdf">PDF</a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="bird" id="bird">
+          <h2 class="subheading">
+            Other Projects
+          </h2>
+
+          <img src="images/mish.gif" alt="A short gif of MishMish, a rosy bourke's parakeet. MishMish pecks at a table, walks over and looks at the camera, and then walks off screen.">
+          <div class="descrip">
+            For more MishMish content, see her on <a href="https://www.instagram.com/shmaltalk/">Instagram</a>.
+          </div>
+        </div>
+
+
+        <!-- <div class="others" id="other">
+          <h2 class="subheading">
+            Other Personal Projects
+          </h2>
+
+          <div class="other-list">
+
+            <div class="other-obj">
+              <div class="other-img">
+                <a href="https://chime.talie.town"><img src="images/chime.png" alt="a white feather on a blue background. The Chime app logo."></a>
+              </div>
+              <div class="other-text">
+                <div class="other-descrip">
+                  Ever wondered what a post might look like in emojis?
+                </div>
+
+                <div class="other-links">
+                  <a href="https://chime.talie.town">Emojify it!</a>
+                </div>
+              </div>
+            </div>
+
+
+
+            <div class="other-obj">
+              <div class="other-img">
+                <a href="https://twitter.com/loonpflug"><img src="images/pigeon.jpg" alt="a cartoon pigeon sitting in a tree surrounded by leaves. Drawn by Lianne Pflug."></a>
+              </div>
+              <div class="other-text">
+                <div class="other-descrip">
+                  My social media avatar, commissioned from Lianne Pflug (@loonpflug).
+                </div>
+
+                <div class="other-links">
+                  <a href="https://twitter.com/loonpflug">Twitter</a>
+                  <a href="https://www.instagram.com/loonpflug/">Instagram</a>
+                  <a href="https://loonpflug.storenvy.com/">Store</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="other-obj">
+              <div class="other-img">
+                <a href="https://rmarcus.info/m3ap/web/index.html"><img src="images/m3ap.png" alt="a mandala-like shape on a green and yellow background."></a>
+              </div>
+              <div class="other-text">
+                <div class="other-descrip">
+                  <a href="https://rmarcus.info/m3ap/web/index.html">M3ap</a>, a mandala-inspired music visualizer. A project from Hack @ Brown 2017.
+                </div>
+
+                <div class="other-links">
+                  I made this with
+                  <a href="https://rmarcus.info">Ryan Marcus</a> and
+                  <a href="https://sofiya.io">Sofiya Semenova</a>.
+                </div>
+              </div>
+            </div>
+
+
+          </div>
+
+
+        </div> -->
+
+      </div>
+    </div>
+  </body>
+</html>
